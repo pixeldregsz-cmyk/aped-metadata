@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #349 — BASTION",
   "description": "A bastion is the strongpoint that holds when the wall is tested. Grey-brown, amber-eyed, flask gripped on slate — massive, middle-aged, and holding the line.",
-  "image": "ipfs://QmVC5rETojDi3QXdpaitzQZHFoYRZMMoizuddgYQ9HrzMZ"
+  "image": "ipfs://QmVC5rETojDi3QXdpaitzQZHFoYRZMMoizuddgYQ9HrzMZ",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/349" }
+  ]
 }

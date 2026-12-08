@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #55 — DEADEYE",
   "description": "Winks like a signature.",
-  "image": "ipfs://QmULp5nBWy7E9Xd1g79SfzciWwmrv14EUp9zVz4v9weTwz"
+  "image": "ipfs://QmULp5nBWy7E9Xd1g79SfzciWwmrv14EUp9zVz4v9weTwz",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/55" }
+  ]
 }

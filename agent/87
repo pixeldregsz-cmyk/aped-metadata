@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #87 — SMALL CHANGE",
   "description": "Everything she hands over looks like small change until you count it later.",
-  "image": "ipfs://QmRCjNv43f1mMMvyKw7R5WHQuPkLb9PGLKtKFtHmraLUmZ"
+  "image": "ipfs://QmRCjNv43f1mMMvyKw7R5WHQuPkLb9PGLKtKFtHmraLUmZ",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/87" }
+  ]
 }

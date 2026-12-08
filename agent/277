@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #277 — KHAKI",
   "description": "Khaki is the dusty tan cloth named for dust itself. Light tan, green-eyed, the ace pinched like orders already read — he does not stand out; that has always been the assignment.",
-  "image": "ipfs://Qmf4KXHDVKay3oSuQcDmXbRCwvvb5t5kD3cR4HnyF2wtzK"
+  "image": "ipfs://Qmf4KXHDVKay3oSuQcDmXbRCwvvb5t5kD3cR4HnyF2wtzK",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/277" }
+  ]
 }

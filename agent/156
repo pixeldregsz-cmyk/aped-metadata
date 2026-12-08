@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #156 — KILN",
   "description": "Jet-black, red eyes, no hat. The cigar burns and the room adjusts.",
-  "image": "ipfs://QmRfxZZCKAjN593Drks2LKSS2LrAjqrnEHXX1GLwotj4yH"
+  "image": "ipfs://QmRfxZZCKAjN593Drks2LKSS2LrAjqrnEHXX1GLwotj4yH",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/156" }
+  ]
 }

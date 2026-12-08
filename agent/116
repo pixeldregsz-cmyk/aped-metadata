@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #116 — REDWOOD",
   "description": "A tree that learned to dress itself. The size of him is the statement.",
-  "image": "ipfs://QmXx8MGbUaHseFyKuUHzBRgQTnHE2xFbnXQBJpw6gbDUku"
+  "image": "ipfs://QmXx8MGbUaHseFyKuUHzBRgQTnHE2xFbnXQBJpw6gbDUku",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/116" }
+  ]
 }

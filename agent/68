@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #68 — CINDER",
   "description": "Tawny and lean. The flat cap has seen every shift there is.",
-  "image": "ipfs://QmUpBarKETnWbsRAmjTPqnini3vZkR5pJvyRaXB4fiTXCC"
+  "image": "ipfs://QmUpBarKETnWbsRAmjTPqnini3vZkR5pJvyRaXB4fiTXCC",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/68" }
+  ]
 }

@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #152 — STOWAWAY",
   "description": "A tiny steel passenger rides in his chest pocket. He acts like it is not there.",
-  "image": "ipfs://QmfEsuGmgfXSNPS3cAKW1TiocbuMvz6Cny8zTzK7HPasXv"
+  "image": "ipfs://QmfEsuGmgfXSNPS3cAKW1TiocbuMvz6Cny8zTzK7HPasXv",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/152" }
+  ]
 }

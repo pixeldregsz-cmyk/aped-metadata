@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #177 — BRIM",
   "description": "The fedora sits low and the cigar sits lower. He talks the way he smokes — short draws, long pauses, and everybody leans in.",
-  "image": "ipfs://QmUFwGZASmiWkDoJZFYEmFaVcoEXYmgtq2yUcThDddZM93"
+  "image": "ipfs://QmUFwGZASmiWkDoJZFYEmFaVcoEXYmgtq2yUcThDddZM93",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/177" }
+  ]
 }

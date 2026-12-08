@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #102 — LEFT BANK",
   "description": "The cigarette is punctuation. She reads the room once, correctly, without notes.",
-  "image": "ipfs://QmZmTMqiT2y73cJdhT5vKKRA5aogPZqrhNNsBDqppWbbm8"
+  "image": "ipfs://QmZmTMqiT2y73cJdhT5vKKRA5aogPZqrhNNsBDqppWbbm8",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/102" }
+  ]
 }

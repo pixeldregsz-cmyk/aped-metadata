@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #168 — PASSKEY",
   "description": "She holds out a key like she is doing you the favour. The cap is backwards. The offer is not.",
-  "image": "ipfs://QmR6uABQLaHf74BwLGcfeevTpExx9U95Gdaavb8DGqe62b"
+  "image": "ipfs://QmR6uABQLaHf74BwLGcfeevTpExx9U95Gdaavb8DGqe62b",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/168" }
+  ]
 }

@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #41 — ODD EYE",
   "description": "One eye on the money. One on the door.",
-  "image": "ipfs://QmNboxLL7SEhsBVtLu4Z4PRbz7VrhnoBt8cRoEh5UU8aQv"
+  "image": "ipfs://QmNboxLL7SEhsBVtLu4Z4PRbz7VrhnoBt8cRoEh5UU8aQv",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/41" }
+  ]
 }

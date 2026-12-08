@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #67 — SILVER TONGUE",
   "description": "Pearl grey and patient. The harmonica does her arguing.",
-  "image": "ipfs://QmQHSnLf65c2qJ49SLBAgQpRKL28zS41KC8eWxJbJTQmeT"
+  "image": "ipfs://QmQHSnLf65c2qJ49SLBAgQpRKL28zS41KC8eWxJbJTQmeT",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/67" }
+  ]
 }

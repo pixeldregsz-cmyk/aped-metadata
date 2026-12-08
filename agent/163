@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #163 — GATEFOLD",
   "description": "He offers the record opened out. Nothing about him is a single.",
-  "image": "ipfs://QmQVbTsc7e93uBMR2C6c7HZ3rpB7CgSM8UzNWVQxjWj9Qn"
+  "image": "ipfs://QmQVbTsc7e93uBMR2C6c7HZ3rpB7CgSM8UzNWVQxjWj9Qn",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/163" }
+  ]
 }

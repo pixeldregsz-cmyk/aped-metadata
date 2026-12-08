@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #17 — GRIZZLY",
   "description": "Salt, pepper, and corduroy. Heavy in every sense.",
-  "image": "ipfs://QmebonkotgszRB9MVBaMndRPGPXy4XYHUFqUsXmgS3RwJE"
+  "image": "ipfs://QmebonkotgszRB9MVBaMndRPGPXy4XYHUFqUsXmgS3RwJE",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/17" }
+  ]
 }

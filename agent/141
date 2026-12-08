@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #141 — LITTLE FUSE",
   "description": "Small pepper, long fuse. She watches your face when you take it.",
-  "image": "ipfs://QmcgnkvbdxK8iNbfDfAs571Waw3Y9hsFwkYRvZU6XqZF3u"
+  "image": "ipfs://QmcgnkvbdxK8iNbfDfAs571Waw3Y9hsFwkYRvZU6XqZF3u",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/141" }
+  ]
 }

@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #52 — THROTTLE",
   "description": "Young, fast, and already unimpressed.",
-  "image": "ipfs://QmdeL44LRYdjLz8JYLo72AHRanBBr7pShBYsK6tR5bDy9c"
+  "image": "ipfs://QmdeL44LRYdjLz8JYLo72AHRanBBr7pShBYsK6tR5bDy9c",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/52" }
+  ]
 }

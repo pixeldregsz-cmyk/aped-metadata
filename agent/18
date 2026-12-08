@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #18 — BLOODHOUND",
   "description": "Gold rims and a waxed canvas jacket. Reads the room first.",
-  "image": "ipfs://QmVPpfDmWL7S5QHnVmeBxPW7FWZJTocyVjpanf16r9MwM7"
+  "image": "ipfs://QmVPpfDmWL7S5QHnVmeBxPW7FWZJTocyVjpanf16r9MwM7",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/18" }
+  ]
 }

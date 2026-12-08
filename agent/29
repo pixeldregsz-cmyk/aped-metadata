@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #29 — FIREBRAND",
   "description": "Cinnamon fur, bottle green. The cigar is presented, not shared.",
-  "image": "ipfs://QmQiKfEHga1YMQyVR3vzqHxttcFycW4uXaoHc7wE1aKBYo"
+  "image": "ipfs://QmQiKfEHga1YMQyVR3vzqHxttcFycW4uXaoHc7wE1aKBYo",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/29" }
+  ]
 }

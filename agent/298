@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #298 — DENIM",
   "description": "Denim is the dusty blue working cloth that outlasts the job. Black fur, amber eyes, harmonica gripped, gold at her ears — lean, middle-aged, and broken in, never broken.",
-  "image": "ipfs://QmRTu5tAY59iNLJt1YP2YSrarwxzVbw11R6moeHmiy8wbZ"
+  "image": "ipfs://QmRTu5tAY59iNLJt1YP2YSrarwxzVbw11R6moeHmiy8wbZ",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/298" }
+  ]
 }

@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #1 — HARRY",
   "description": "Red eyes. Gold jacket. First at the table.",
-  "image": "ipfs://QmbNyaLw3uxgiD4ZGruFaV32BHe1C3JeeNw8YryypX9dQ2"
+  "image": "ipfs://QmbNyaLw3uxgiD4ZGruFaV32BHe1C3JeeNw8YryypX9dQ2",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/1" }
+  ]
 }

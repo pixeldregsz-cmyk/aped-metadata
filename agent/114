@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #114 — BAD PENNY",
   "description": "He keeps turning up. That is the whole reputation.",
-  "image": "ipfs://Qma1fLJ3ypiafJnC5GDZnNJnxrUuHLaT3cbEtUFh4jTgHg"
+  "image": "ipfs://Qma1fLJ3ypiafJnC5GDZnNJnxrUuHLaT3cbEtUFh4jTgHg",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/114" }
+  ]
 }

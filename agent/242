@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #242 — PEWTER",
   "description": "Pewter is the grey metal the old flasks were poured from. Ash-grey on slate, flask gripped — every dent he carries is provenance, and he does not shine.",
-  "image": "ipfs://QmbRqKoM54AXuMktSdLETvzf4VLYGdJkVF9vfLBB71zZc7"
+  "image": "ipfs://QmbRqKoM54AXuMktSdLETvzf4VLYGdJkVF9vfLBB71zZc7",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/242" }
+  ]
 }

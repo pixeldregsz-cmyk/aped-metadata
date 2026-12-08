@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #229 — WALNUT",
   "description": "Walnut is the deep brown wood that darkens where hands touch it. Amber eyes, bare head, flask gripped — nothing on him is decoration.",
-  "image": "ipfs://QmXkNthmTXMkZNmiXysNi8LdwaZdGkWx2whbs8vwkYR1x4"
+  "image": "ipfs://QmXkNthmTXMkZNmiXysNi8LdwaZdGkWx2whbs8vwkYR1x4",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/229" }
+  ]
 }

@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #384 — MINT",
   "description": "Mint is where the coins are struck and the leaf that cools. Golden-blonde, hazel-eyed, the record offered on pale mint — athletic as delivered, younger, and fresh-struck.",
-  "image": "ipfs://QmakVve1AKqNRD6NXMKAt2zgjxwA2tjSdqAJVvEFbRmt4U"
+  "image": "ipfs://QmakVve1AKqNRD6NXMKAt2zgjxwA2tjSdqAJVvEFbRmt4U",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/384" }
+  ]
 }

@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #58 — NEWSIE",
   "description": "Green eyes, flat cap. He heard it before you did.",
-  "image": "ipfs://QmYvYQZGGWDQPJ5VCZivZU1ZV7d2RNeWZbhnLvuK9rmeen"
+  "image": "ipfs://QmYvYQZGGWDQPJ5VCZivZU1ZV7d2RNeWZbhnLvuK9rmeen",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/58" }
+  ]
 }

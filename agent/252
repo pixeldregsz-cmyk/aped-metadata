@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #252 — ALABASTER",
   "description": "Alabaster is the pale stone carved for the things meant to outlast grief. Grey-white, heavy-set, flask gripped — he does not weather the way other stone does; he smooths.",
-  "image": "ipfs://QmZSoPhuwKYFq88BgqUFjEkhoi4oKQqPZxkqDMeUhkYruy"
+  "image": "ipfs://QmZSoPhuwKYFq88BgqUFjEkhoi4oKQqPZxkqDMeUhkYruy",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/252" }
+  ]
 }

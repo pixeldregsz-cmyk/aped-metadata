@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #223 — BUTTER",
   "description": "Cream-blond and heavy-set, he is smooth all the way through — the dice rest in his palm like he is offering dessert. Nothing about him scrapes.",
-  "image": "ipfs://QmYSJ5Aqrx5tYewYPyXDZoix99PKrkuvSA4HNsKKCwR6P4"
+  "image": "ipfs://QmYSJ5Aqrx5tYewYPyXDZoix99PKrkuvSA4HNsKKCwR6P4",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/223" }
+  ]
 }

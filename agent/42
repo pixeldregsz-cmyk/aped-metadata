@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #42 — SLOW BURN",
   "description": "Never hurried. Never late with the bill.",
-  "image": "ipfs://QmQZy3HXFA6aUGpr7JLnYRB9NRTDJKZLL56Zmmo4S3P3jL"
+  "image": "ipfs://QmQZy3HXFA6aUGpr7JLnYRB9NRTDJKZLL56Zmmo4S3P3jL",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/42" }
+  ]
 }

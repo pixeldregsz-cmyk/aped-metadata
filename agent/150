@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #150 — HEAVY ROTATION",
   "description": "He plays the same side until the grooves give out, then buys the record again.",
-  "image": "ipfs://QmPXUg1zLCDhcNAMQnDvsgYSzikn6EFTaJfWjXFYwz4f6m"
+  "image": "ipfs://QmPXUg1zLCDhcNAMQnDvsgYSzikn6EFTaJfWjXFYwz4f6m",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/150" }
+  ]
 }

@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #106 — FIRST PRESSING",
   "description": "He offers the record like an original he pressed himself. His is not the cheap one.",
-  "image": "ipfs://QmavDBXfNh73KHFc3QYc1xM961z2N7zFtcyZHXLBGWGHn8"
+  "image": "ipfs://QmavDBXfNh73KHFc3QYc1xM961z2N7zFtcyZHXLBGWGHn8",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/106" }
+  ]
 }

@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #147 — ALL EARS",
   "description": "Three eyes, one ear too big. She hears what you said and what you meant.",
-  "image": "ipfs://QmcxKE9eH21vLrKnpK8e5f97kCNwZmugGR5uLzTY6xdx7J"
+  "image": "ipfs://QmcxKE9eH21vLrKnpK8e5f97kCNwZmugGR5uLzTY6xdx7J",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/147" }
+  ]
 }

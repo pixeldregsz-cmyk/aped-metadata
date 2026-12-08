@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #207 — WORMWOOD",
   "description": "Wormwood is the bitter part of the bottle, and he has made his peace with being that. Nothing sweet has ever survived him.",
-  "image": "ipfs://QmeQUJ2s17iykKBgssZt5KzKuwcvX8wenxUFMNbFmmfuLN"
+  "image": "ipfs://QmeQUJ2s17iykKBgssZt5KzKuwcvX8wenxUFMNbFmmfuLN",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/207" }
+  ]
 }

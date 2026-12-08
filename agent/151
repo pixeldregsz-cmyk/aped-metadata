@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #151 — RED DIRT",
   "description": "He plays like the road owes him a song and he is collecting in instalments.",
-  "image": "ipfs://QmaWxUbQZGThVsiVWS9o1zsmZTF2NLZvwjyKnZwEAT3irv"
+  "image": "ipfs://QmaWxUbQZGThVsiVWS9o1zsmZTF2NLZvwjyKnZwEAT3irv",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/151" }
+  ]
 }

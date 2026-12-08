@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #208 — RELAY",
   "description": "She passes the watch on like a baton, lid open, the time showing. A relay only works if you trust the hand behind you — hers is already open.",
-  "image": "ipfs://QmW3GU5WLmfp5pPaWc9j4pnrT1vg8tA8xB8u42UwbxkqRD"
+  "image": "ipfs://QmW3GU5WLmfp5pPaWc9j4pnrT1vg8tA8xB8u42UwbxkqRD",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/208" }
+  ]
 }

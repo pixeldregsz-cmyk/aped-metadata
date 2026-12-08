@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #98 — HONEYSUCKLE",
   "description": "She plays sweet enough to lower the room's guard. Do not let it.",
-  "image": "ipfs://QmR7V4SLyfmmqEjhYLJWdHVeHEHGYw8XiVaVEzCj3TksFx"
+  "image": "ipfs://QmR7V4SLyfmmqEjhYLJWdHVeHEHGYw8XiVaVEzCj3TksFx",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/98" }
+  ]
 }

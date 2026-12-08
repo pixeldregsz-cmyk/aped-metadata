@@ -2,5 +2,8 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ApEd #422 — CHAMPAGNE",
   "description": "Champagne is the pale gold that celebrates, kept cold and under pressure for the moment the cork gives. Auburn-red, steel-grey-eyed, record offered on pale gold — lean, middle-aged, and marking the occasion.",
-  "image": "ipfs://QmS9rHv4jsoeMHJ865RQjHMGUx7wUMRvAtAh9sojqLnDKN"
+  "image": "ipfs://QmS9rHv4jsoeMHJ865RQjHMGUx7wUMRvAtAh9sojqLnDKN",
+  "endpoints": [
+    { "name": "mcp", "endpoint": "https://aped-agent-runtime.netlify.app/mcp/422" }
+  ]
 }
