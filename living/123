@@ -1,0 +1,89 @@
+{
+  "tokenId": 123,
+  "name": "OPEN RANGE",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Rare",
+    "score": 1585.2
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "pale green"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "dark honey-brown"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "red-and-white"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "black cowboy hat"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "steel grey"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "thick cigar"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "athletic"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "none"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmYtr6ntv9X3ccXFQMPLvKWsv69uvjwFJroKBqNECJikhY",
+  "currentLook": {
+    "image": "ipfs://QmYtr6ntv9X3ccXFQMPLvKWsv69uvjwFJroKBqNECJikhY",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/123",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

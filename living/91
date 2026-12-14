@@ -1,0 +1,89 @@
+{
+  "tokenId": 91,
+  "name": "TEN COUNT",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Rare",
+    "score": 1573.2
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "burnt orange"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "ash brown"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "olive canvas"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "tan cowboy hat"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "green, black eye at frame-right"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "thick cigar"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "wiry"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "none"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmYQjgcHqiCAhditFV2Mqd5JzJoA3EaBCiirSr84iE5h6T",
+  "currentLook": {
+    "image": "ipfs://QmYQjgcHqiCAhditFV2Mqd5JzJoA3EaBCiirSr84iE5h6T",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/91",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

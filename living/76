@@ -1,0 +1,89 @@
+{
+  "tokenId": 76,
+  "name": "FOCUS",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Rare",
+    "score": 1530.2
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "warm sand"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "ash-grey"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "burgundy leather"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "brown beret"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "hazel"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "brass monocle"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "brass key"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "offer"
+    },
+    {
+      "trait_type": "Build",
+      "value": "lean"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "none"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmcA2q5sUs7QXaa6iC6gAMGt4T2KWj6htDpa33dXa6HyEm",
+  "currentLook": {
+    "image": "ipfs://QmcA2q5sUs7QXaa6iC6gAMGt4T2KWj6htDpa33dXa6HyEm",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/76",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

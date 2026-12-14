@@ -1,0 +1,89 @@
+{
+  "tokenId": 384,
+  "name": "MINT",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Uncommon",
+    "score": 696.8
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "pale mint, as delivered"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "golden-blonde"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "plum-and-black"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "black headband"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "hazel"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "vinyl record"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "offer"
+    },
+    {
+      "trait_type": "Build",
+      "value": "heavy-set, reads athletic as delivered"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "none"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Female"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmakVve1AKqNRD6NXMKAt2zgjxwA2tjSdqAJVvEFbRmt4U",
+  "currentLook": {
+    "image": "ipfs://QmakVve1AKqNRD6NXMKAt2zgjxwA2tjSdqAJVvEFbRmt4U",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/384",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

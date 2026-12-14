@@ -1,0 +1,89 @@
+{
+  "tokenId": 5,
+  "name": "SLEDGE",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Rare",
+    "score": 1336.9
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "deep burgundy"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "dark brown"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "cream-white and black racing"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "none (bare head)"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "heavy-lidded"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "blunt"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "heavy-set"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "earrings; lip rings"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Female"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmUTd7fvEjmjTTG51zaLp5sadSnWJhr46XJxGexFvzaJsg",
+  "currentLook": {
+    "image": "ipfs://QmUTd7fvEjmjTTG51zaLp5sadSnWJhr46XJxGexFvzaJsg",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/5",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

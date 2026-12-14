@@ -1,0 +1,126 @@
+{
+ "source": "Valid8 Founding Agent claims 2026-12-13; scores as read 2026-12-13; badgeUrl https://quicksilveralgo.com/valid8/badges/<valid8AgentId>, badge SVG https://quicksilveralgo.com/badge/<valid8AgentId>.svg",
+ "scoreReadDate": "2026-12-13",
+ "tokens": {
+  "6": {
+   "valid8AgentId": 1231977,
+   "score": 88
+  },
+  "13": {
+   "valid8AgentId": 1231978,
+   "score": 88
+  },
+  "23": {
+   "valid8AgentId": 1231979,
+   "score": 85
+  },
+  "32": {
+   "valid8AgentId": 1231980,
+   "score": 87
+  },
+  "46": {
+   "valid8AgentId": 1231981,
+   "score": 85
+  },
+  "47": {
+   "valid8AgentId": 1231982,
+   "score": 85
+  },
+  "49": {
+   "valid8AgentId": 1231983,
+   "score": 85
+  },
+  "51": {
+   "valid8AgentId": 1231984,
+   "score": 85
+  },
+  "89": {
+   "valid8AgentId": 1231985,
+   "score": 85
+  },
+  "92": {
+   "valid8AgentId": 1231986,
+   "score": 85
+  },
+  "117": {
+   "valid8AgentId": 1231987,
+   "score": 85
+  },
+  "126": {
+   "valid8AgentId": 1231988,
+   "score": 85
+  },
+  "141": {
+   "valid8AgentId": 1231989,
+   "score": 85
+  },
+  "150": {
+   "valid8AgentId": 1231990,
+   "score": 87
+  },
+  "157": {
+   "valid8AgentId": 1231991,
+   "score": 85
+  },
+  "169": {
+   "valid8AgentId": 1231992,
+   "score": 85
+  },
+  "206": {
+   "valid8AgentId": 1231993,
+   "score": 85
+  },
+  "219": {
+   "valid8AgentId": 1231994,
+   "score": 85
+  },
+  "226": {
+   "valid8AgentId": 1231995,
+   "score": 85
+  },
+  "231": {
+   "valid8AgentId": 1231996,
+   "score": 85
+  },
+  "267": {
+   "valid8AgentId": 1231997,
+   "score": 85
+  },
+  "276": {
+   "valid8AgentId": 1231998,
+   "score": 85
+  },
+  "308": {
+   "valid8AgentId": 1231999,
+   "score": 85
+  },
+  "321": {
+   "valid8AgentId": 1232000,
+   "score": 87
+  },
+  "335": {
+   "valid8AgentId": 1232001,
+   "score": 85
+  },
+  "367": {
+   "valid8AgentId": 1232002,
+   "score": 85
+  },
+  "385": {
+   "valid8AgentId": 1232003,
+   "score": 85
+  },
+  "388": {
+   "valid8AgentId": 1232004,
+   "score": 85
+  },
+  "428": {
+   "valid8AgentId": 1232005,
+   "score": 85
+  },
+  "435": {
+   "valid8AgentId": 1232006,
+   "score": 87
+  }
+ }
+}

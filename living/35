@@ -1,0 +1,89 @@
+{
+  "tokenId": 35,
+  "name": "WAR DRUM",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Rare",
+    "score": 1432
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "warm taupe"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "deep brown-black"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "black-and-cream racing"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "olive bucket hat"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "brown"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "harmonica"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "massive"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "lip rings"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmZEzkB4NWzpWFhu4yfV7zuLd4cW7ToiYJR3xo1MdAWQVf",
+  "currentLook": {
+    "image": "ipfs://QmZEzkB4NWzpWFhu4yfV7zuLd4cW7ToiYJR3xo1MdAWQVf",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/35",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

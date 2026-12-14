@@ -1,0 +1,89 @@
+{
+  "tokenId": 75,
+  "name": "BLINK",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Rare",
+    "score": 1341.5
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "pale mint"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "sandy red"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "black-and-tan panelled"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "rust bucket hat"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "wink"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "cigarette"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "wiry"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "cheek stitches"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmXoMLm8Wim3hS4adhMXxa9tT9UJpnYegBf3kBdJHWZ9Wr",
+  "currentLook": {
+    "image": "ipfs://QmXoMLm8Wim3hS4adhMXxa9tT9UJpnYegBf3kBdJHWZ9Wr",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/75",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

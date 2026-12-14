@@ -1,0 +1,89 @@
+{
+  "tokenId": 122,
+  "name": "HALF LIGHT",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Legendary",
+    "score": 2236
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "rust orange"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "mousy grey"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "brown-and-black"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "navy beanie"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "milky blind (frame-right); amber (frame-left)"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "pocket watch"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "lean"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "blind eye"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmPhe3NyfcaUxVpLRhUB7j9MrEiMFLCPZZpq4CVacurzTd",
+  "currentLook": {
+    "image": "ipfs://QmPhe3NyfcaUxVpLRhUB7j9MrEiMFLCPZZpq4CVacurzTd",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/122",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

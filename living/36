@@ -1,0 +1,89 @@
+{
+  "tokenId": 36,
+  "name": "NEEDLE",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Legendary",
+    "score": 2072.1
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "midnight teal"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "mahogany-red"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "ivory-and-copper racing"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "straw hat"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "with her"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "oversized amber-lens sunglasses"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "vinyl record"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "athletic"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "earrings"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Female"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmXpfCaWPyPWYgp2SckTBRS8mvATbVizy2jBq7tDfmT2f2",
+  "currentLook": {
+    "image": "ipfs://QmXpfCaWPyPWYgp2SckTBRS8mvATbVizy2jBq7tDfmT2f2",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/36",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

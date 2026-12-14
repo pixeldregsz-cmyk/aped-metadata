@@ -1,0 +1,89 @@
+{
+  "tokenId": 125,
+  "name": "CLOSING TIME",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Epic",
+    "score": 1885.7
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "amber"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "black shot with silver"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "charcoal-and-red"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "black beret"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "brown, heavily bloodshot"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "hip flask"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "heavy-set"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "none"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmZFwphHdZha2G69p9ECPhgJAHC9wrYyZCTop42QXkZTLC",
+  "currentLook": {
+    "image": "ipfs://QmZFwphHdZha2G69p9ECPhgJAHC9wrYyZCTop42QXkZTLC",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/125",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

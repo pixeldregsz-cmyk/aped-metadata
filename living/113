@@ -1,0 +1,89 @@
+{
+  "tokenId": 113,
+  "name": "NIGHT CLERK",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Rare",
+    "score": 1510.3
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "ivory"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "salt-and-pepper"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "grey-and-black panelled"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "charcoal fedora"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "brown"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "round clear glasses"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "brass key"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "wiry"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "none"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmdfLs1gckrKhCg1E15jmoRPPgiXRwWkahBWYVvHYUizr4",
+  "currentLook": {
+    "image": "ipfs://QmdfLs1gckrKhCg1E15jmoRPPgiXRwWkahBWYVvHYUizr4",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/113",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

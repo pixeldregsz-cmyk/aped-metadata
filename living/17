@@ -1,0 +1,89 @@
+{
+  "tokenId": 17,
+  "name": "GRIZZLY",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Rare",
+    "score": 1608.5
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "copper-brown"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "salt-and-pepper grizzled"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "forest-green corduroy"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "backwards grey cap"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "brown"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "cigar"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "heavy-set"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "lip rings"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmebonkotgszRB9MVBaMndRPGPXy4XYHUFqUsXmgS3RwJE",
+  "currentLook": {
+    "image": "ipfs://QmebonkotgszRB9MVBaMndRPGPXy4XYHUFqUsXmgS3RwJE",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/17",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

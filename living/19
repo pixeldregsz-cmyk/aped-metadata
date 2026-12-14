@@ -1,0 +1,89 @@
+{
+  "tokenId": 19,
+  "name": "SUGAR RIOT",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Epic",
+    "score": 1895.8
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "warm charcoal"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "pale cream-blonde"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "white-and-red racing"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "backwards pink cap"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "amber"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "cigarette"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "petite"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "earrings"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Female"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmNsoSkTh7pW5WXwHM8EBdcX2xYJVwdjPyvw4pwWLMpb5D",
+  "currentLook": {
+    "image": "ipfs://QmNsoSkTh7pW5WXwHM8EBdcX2xYJVwdjPyvw4pwWLMpb5D",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/19",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

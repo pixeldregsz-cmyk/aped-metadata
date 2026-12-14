@@ -1,0 +1,89 @@
+{
+  "tokenId": 97,
+  "name": "GINGER SNAP",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Rare",
+    "score": 1181.1
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "deep blue"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "ginger"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "yellow-and-black panelled"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "black backwards cap"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "green"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "cigarette"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "wiry"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "none"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmUypiXknXfjCLxRoUTvzf6JGyZTmKmD8JGWnYXKFcocw5",
+  "currentLook": {
+    "image": "ipfs://QmUypiXknXfjCLxRoUTvzf6JGyZTmKmD8JGWnYXKFcocw5",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/97",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

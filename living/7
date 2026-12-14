@@ -1,0 +1,89 @@
+{
+  "tokenId": 7,
+  "name": "BLACK WIDOW",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Mythic",
+    "score": 2710.7
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "deep cobalt blue"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "sleek black-cherry"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "pearl-white and black racing"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "headband"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "green-hazel"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "blunt"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "lean"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "earrings; nose ring"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Female"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Mythic"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmQA3W4416Q5kQ4QvyyifJZaxv2YyXntuK4EkP3ZzDh6EG",
+  "currentLook": {
+    "image": "ipfs://QmQA3W4416Q5kQ4QvyyifJZaxv2YyXntuK4EkP3ZzDh6EG",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/7",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

@@ -1,0 +1,89 @@
+{
+  "tokenId": 78,
+  "name": "MIDNIGHT",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Rare",
+    "score": 1578.5
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "charcoal black"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "blue-black"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "white-and-red panelled"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "orange backwards cap"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "green"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "thick cigar"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "athletic"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "none"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmXQRrF5Y9yQGKfzcHrtBdqKJtN7BwFG9mKd5y6HZJCXCy",
+  "currentLook": {
+    "image": "ipfs://QmXQRrF5Y9yQGKfzcHrtBdqKJtN7BwFG9mKd5y6HZJCXCy",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/78",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

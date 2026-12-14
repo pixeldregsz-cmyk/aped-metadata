@@ -1,0 +1,89 @@
+{
+  "tokenId": 1,
+  "name": "HARRY",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Rare",
+    "score": 1433.9
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "deep violet"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "black"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "mustard-gold racing"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "backwards black cap"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "huge bloodshot, bloodshot"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "red aviators"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "cigar"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "athletic"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "cheek stitches; lip rings"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmbNyaLw3uxgiD4ZGruFaV32BHe1C3JeeNw8YryypX9dQ2",
+  "currentLook": {
+    "image": "ipfs://QmbNyaLw3uxgiD4ZGruFaV32BHe1C3JeeNw8YryypX9dQ2",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/1",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

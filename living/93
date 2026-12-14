@@ -1,0 +1,89 @@
+{
+  "tokenId": 93,
+  "name": "ROAD MAP",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Rare",
+    "score": 1514.4
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "warm grey"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "sandy blonde"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "purple-and-black panelled"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "black beanie"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "hazel, heavily bloodshot"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "cigarette"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "lean"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "none"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmayFjYxZw3YhcidareRHCv1ztDM2uxUuZvhLHv3AA1Ncx",
+  "currentLook": {
+    "image": "ipfs://QmayFjYxZw3YhcidareRHCv1ztDM2uxUuZvhLHv3AA1Ncx",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/93",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

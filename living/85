@@ -1,0 +1,89 @@
+{
+  "tokenId": 85,
+  "name": "SECOND HAND",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Epic",
+    "score": 1654.9
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "oxblood"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "dark blonde"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "charcoal wool"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "grey fedora"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "steel grey"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "round clear glasses"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "pocket watch"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "lean"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "cheek stitches; frame-left"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmbRDn1qKN4sHhRFmJXAGsf4wvjwRguphmkEwiLtgfspmX",
+  "currentLook": {
+    "image": "ipfs://QmbRDn1qKN4sHhRFmJXAGsf4wvjwRguphmkEwiLtgfspmX",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/85",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

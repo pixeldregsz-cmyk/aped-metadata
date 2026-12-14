@@ -1,0 +1,89 @@
+{
+  "tokenId": 96,
+  "name": "GOLD LEAF",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Epic",
+    "score": 1884
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "gold"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "dark chocolate"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "forest-green-and-cream panelled"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "burgundy flat cap"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "amber, lightly bloodshot"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "thick cigar"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "athletic"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "none"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://Qmc5B2q9d6bwsJLn3aVAyiB1Y6nWdDmG1Vt8ztKwwQvudb",
+  "currentLook": {
+    "image": "ipfs://Qmc5B2q9d6bwsJLn3aVAyiB1Y6nWdDmG1Vt8ztKwwQvudb",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/96",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

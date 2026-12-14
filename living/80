@@ -1,0 +1,89 @@
+{
+  "tokenId": 80,
+  "name": "LONG PLAY",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Uncommon",
+    "score": 1032.4
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "deep violet"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "silver-white"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "black leather"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "red beret"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "steel grey"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "vinyl record"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "athletic"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "none"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Female"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmXYgJbLaSMM1hPr6s57e4MQ21t5yi2NJp8C2J5eCekddN",
+  "currentLook": {
+    "image": "ipfs://QmXYgJbLaSMM1hPr6s57e4MQ21t5yi2NJp8C2J5eCekddN",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/80",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

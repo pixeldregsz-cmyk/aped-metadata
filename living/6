@@ -1,0 +1,105 @@
+{
+  "tokenId": 6,
+  "name": "IRON LUNG",
+  "generation": 0,
+  "minted": true,
+  "owner": "0x4f9883c7331ba59a56360ffa3c332e0bc09029fc",
+  "stage": "Adult",
+  "heldDays": 13,
+  "rarity": {
+    "tier": "Mythic",
+    "score": 2821.8
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "deep forest green"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "deep chocolate-brown"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "burnt-orange suede"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "beanie"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "amber-brown"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "no glasses"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "pipe"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "heavy-set"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "none"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Mythic"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmaqqzSxCjKQTZYRXFck4HMqp79NmaCuNjWCGoT2YuKZSS",
+  "currentLook": {
+    "image": "ipfs://QmaqqzSxCjKQTZYRXFck4HMqp79NmaCuNjWCGoT2YuKZSS",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": "0xe3b0fcaf05b4dd7379852849d7193eacb26dfaa9",
+  "agentId": 1232016,
+  "endpoint": "https://aped-agent-runtime.netlify.app/mcp/6",
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/6",
+  "badges": [
+    {
+      "kind": "valid8-founding-agent",
+      "agentId": 1231977,
+      "score": 88,
+      "badgeUrl": "https://quicksilveralgo.com/valid8/badges/1231977"
+    }
+  ],
+  "events": [
+    {
+      "kind": "minted",
+      "detail": "Minted on Base in block 64416037 (2026-11-30T21:19:43.000Z); held 13 days at snapshot."
+    },
+    {
+      "kind": "founding-agent",
+      "detail": "Valid8 Founding Agent 1231977, score 88 (read 2026-12-13); badge https://quicksilveralgo.com/valid8/badges/1231977."
+    }
+  ],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

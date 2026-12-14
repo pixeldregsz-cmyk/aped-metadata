@@ -1,0 +1,89 @@
+{
+  "tokenId": 2,
+  "name": "VENOM",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Mythic",
+    "score": 2461.3
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "deep indigo"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "chestnut-red"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "emerald racing"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "backwards cap"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "amber"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "amber aviators"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "cigarette"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "athletic"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "earrings; lip rings"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Female"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Mythic"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmSK1UdYRUb7oWVEVH9qArt22UytvkCK2kQpjQx4sQFtFx",
+  "currentLook": {
+    "image": "ipfs://QmSK1UdYRUb7oWVEVH9qArt22UytvkCK2kQpjQx4sQFtFx",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/2",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

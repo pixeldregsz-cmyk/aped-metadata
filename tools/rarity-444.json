@@ -1,0 +1,2225 @@
+{
+ "source": "mutant-fleet/out/rarity-final-444.md, locked 2026-11-17 (score_rarity.py, BUILD-BOOK section 7)",
+ "tokens": {
+  "2": {
+   "tier": "Mythic",
+   "callsign": "VENOM",
+   "score": 2461.3
+  },
+  "6": {
+   "tier": "Mythic",
+   "callsign": "IRON LUNG",
+   "score": 2821.8
+  },
+  "7": {
+   "tier": "Mythic",
+   "callsign": "BLACK WIDOW",
+   "score": 2710.7
+  },
+  "15": {
+   "tier": "Mythic",
+   "callsign": "PAYBACK",
+   "score": 2676.2
+  },
+  "42": {
+   "tier": "Mythic",
+   "callsign": "SLOW BURN",
+   "score": 2271.2
+  },
+  "139": {
+   "tier": "Mythic",
+   "callsign": "BOILERPLATE",
+   "score": 2257.3
+  },
+  "146": {
+   "tier": "Mythic",
+   "callsign": "PATCHWORK",
+   "score": 2681.7
+  },
+  "8": {
+   "tier": "Legendary",
+   "callsign": "GOLD FANG",
+   "score": 2192.7
+  },
+  "10": {
+   "tier": "Legendary",
+   "callsign": "SCAR",
+   "score": 2169.7
+  },
+  "12": {
+   "tier": "Legendary",
+   "callsign": "SANDSTORM",
+   "score": 2060.8
+  },
+  "16": {
+   "tier": "Legendary",
+   "callsign": "IRON MAIDEN",
+   "score": 2154.0
+  },
+  "22": {
+   "tier": "Legendary",
+   "callsign": "WHITEOUT",
+   "score": 2055.5
+  },
+  "34": {
+   "tier": "Legendary",
+   "callsign": "LOCKJAW",
+   "score": 2022.8
+  },
+  "36": {
+   "tier": "Legendary",
+   "callsign": "NEEDLE",
+   "score": 2072.1
+  },
+  "40": {
+   "tier": "Legendary",
+   "callsign": "MATINEE",
+   "score": 2071.6
+  },
+  "89": {
+   "tier": "Legendary",
+   "callsign": "BALLAST",
+   "score": 2240.9
+  },
+  "122": {
+   "tier": "Legendary",
+   "callsign": "HALF LIGHT",
+   "score": 2236.0
+  },
+  "133": {
+   "tier": "Legendary",
+   "callsign": "SHUTEYE",
+   "score": 2251.0
+  },
+  "148": {
+   "tier": "Legendary",
+   "callsign": "WAX PACK",
+   "score": 2243.5
+  },
+  "149": {
+   "tier": "Legendary",
+   "callsign": "COLD SPOT",
+   "score": 2101.2
+  },
+  "3": {
+   "tier": "Epic",
+   "callsign": "SILVERBACK",
+   "score": 1923.6
+  },
+  "9": {
+   "tier": "Epic",
+   "callsign": "OUTLAW",
+   "score": 1797.8
+  },
+  "19": {
+   "tier": "Epic",
+   "callsign": "SUGAR RIOT",
+   "score": 1895.8
+  },
+  "21": {
+   "tier": "Epic",
+   "callsign": "WILDCAT",
+   "score": 1836.7
+  },
+  "23": {
+   "tier": "Epic",
+   "callsign": "FUSE",
+   "score": 1638.3
+  },
+  "32": {
+   "tier": "Epic",
+   "callsign": "TOMBSTONE",
+   "score": 1800.4
+  },
+  "41": {
+   "tier": "Epic",
+   "callsign": "ODD EYE",
+   "score": 1703.5
+  },
+  "43": {
+   "tier": "Epic",
+   "callsign": "BLACKOUT",
+   "score": 1659.6
+  },
+  "46": {
+   "tier": "Epic",
+   "callsign": "GREENLIGHT",
+   "score": 1971.0
+  },
+  "47": {
+   "tier": "Epic",
+   "callsign": "LAST WITNESS",
+   "score": 2015.4
+  },
+  "48": {
+   "tier": "Epic",
+   "callsign": "HEMLOCK",
+   "score": 1647.0
+  },
+  "53": {
+   "tier": "Epic",
+   "callsign": "COLD DECK",
+   "score": 1873.8
+  },
+  "56": {
+   "tier": "Epic",
+   "callsign": "DEEP CUT",
+   "score": 1626.2
+  },
+  "57": {
+   "tier": "Epic",
+   "callsign": "SKELETON KEY",
+   "score": 1663.3
+  },
+  "60": {
+   "tier": "Epic",
+   "callsign": "FATHER TIME",
+   "score": 1664.9
+  },
+  "63": {
+   "tier": "Epic",
+   "callsign": "MATCHSTICK",
+   "score": 1703.8
+  },
+  "66": {
+   "tier": "Epic",
+   "callsign": "REDCAP",
+   "score": 1685.9
+  },
+  "67": {
+   "tier": "Epic",
+   "callsign": "SILVER TONGUE",
+   "score": 1732.5
+  },
+  "69": {
+   "tier": "Epic",
+   "callsign": "BARREL",
+   "score": 1809.9
+  },
+  "71": {
+   "tier": "Epic",
+   "callsign": "SPLIT",
+   "score": 1908.0
+  },
+  "81": {
+   "tier": "Epic",
+   "callsign": "COYOTE",
+   "score": 1796.9
+  },
+  "82": {
+   "tier": "Epic",
+   "callsign": "LOW ROLLER",
+   "score": 1869.4
+  },
+  "85": {
+   "tier": "Epic",
+   "callsign": "SECOND HAND",
+   "score": 1654.9
+  },
+  "87": {
+   "tier": "Epic",
+   "callsign": "SMALL CHANGE",
+   "score": 1864.7
+  },
+  "96": {
+   "tier": "Epic",
+   "callsign": "GOLD LEAF",
+   "score": 1884.0
+  },
+  "108": {
+   "tier": "Epic",
+   "callsign": "TONIC",
+   "score": 1802.3
+  },
+  "119": {
+   "tier": "Epic",
+   "callsign": "HARD COPY",
+   "score": 1808.0
+  },
+  "125": {
+   "tier": "Epic",
+   "callsign": "CLOSING TIME",
+   "score": 1885.7
+  },
+  "126": {
+   "tier": "Epic",
+   "callsign": "DOUBLE VISION",
+   "score": 1870.0
+  },
+  "130": {
+   "tier": "Epic",
+   "callsign": "VENETIAN",
+   "score": 1816.1
+  },
+  "138": {
+   "tier": "Epic",
+   "callsign": "LOW TIDE",
+   "score": 1801.8
+  },
+  "147": {
+   "tier": "Epic",
+   "callsign": "ALL EARS",
+   "score": 1935.3
+  },
+  "150": {
+   "tier": "Epic",
+   "callsign": "HEAVY ROTATION",
+   "score": 1656.3
+  },
+  "1": {
+   "tier": "Rare",
+   "callsign": "HARRY",
+   "score": 1433.9
+  },
+  "4": {
+   "tier": "Rare",
+   "callsign": "RIOT",
+   "score": 1156.3
+  },
+  "5": {
+   "tier": "Rare",
+   "callsign": "SLEDGE",
+   "score": 1336.9
+  },
+  "11": {
+   "tier": "Rare",
+   "callsign": "THE COLLECTOR",
+   "score": 1377.2
+  },
+  "13": {
+   "tier": "Rare",
+   "callsign": "JUGGERNAUT",
+   "score": 1387.0
+  },
+  "14": {
+   "tier": "Rare",
+   "callsign": "REDLINE",
+   "score": 1279.8
+  },
+  "17": {
+   "tier": "Rare",
+   "callsign": "GRIZZLY",
+   "score": 1608.5
+  },
+  "18": {
+   "tier": "Rare",
+   "callsign": "BLOODHOUND",
+   "score": 1487.7
+  },
+  "24": {
+   "tier": "Rare",
+   "callsign": "RAZOR",
+   "score": 1199.1
+  },
+  "26": {
+   "tier": "Rare",
+   "callsign": "NIGHTSHADE",
+   "score": 1120.2
+  },
+  "27": {
+   "tier": "Rare",
+   "callsign": "WARHORSE",
+   "score": 1536.0
+  },
+  "29": {
+   "tier": "Rare",
+   "callsign": "FIREBRAND",
+   "score": 1452.3
+  },
+  "30": {
+   "tier": "Rare",
+   "callsign": "JACKPOT",
+   "score": 1376.4
+  },
+  "31": {
+   "tier": "Rare",
+   "callsign": "ICE PICK",
+   "score": 1479.8
+  },
+  "33": {
+   "tier": "Rare",
+   "callsign": "RIGGED",
+   "score": 1563.5
+  },
+  "35": {
+   "tier": "Rare",
+   "callsign": "WAR DRUM",
+   "score": 1432.0
+  },
+  "37": {
+   "tier": "Rare",
+   "callsign": "HOTHEAD",
+   "score": 1600.8
+  },
+  "38": {
+   "tier": "Rare",
+   "callsign": "CUTTHROAT",
+   "score": 1096.2
+  },
+  "39": {
+   "tier": "Rare",
+   "callsign": "VICE",
+   "score": 1595.0
+  },
+  "44": {
+   "tier": "Rare",
+   "callsign": "SNAKE EYES",
+   "score": 1427.0
+  },
+  "45": {
+   "tier": "Rare",
+   "callsign": "WARHAMMER",
+   "score": 1375.4
+  },
+  "49": {
+   "tier": "Rare",
+   "callsign": "SHINER",
+   "score": 1288.7
+  },
+  "50": {
+   "tier": "Rare",
+   "callsign": "PAYDIRT",
+   "score": 1196.4
+  },
+  "51": {
+   "tier": "Rare",
+   "callsign": "VELVET HAMMER",
+   "score": 1567.2
+  },
+  "54": {
+   "tier": "Rare",
+   "callsign": "UNDERTAKER",
+   "score": 1514.6
+  },
+  "55": {
+   "tier": "Rare",
+   "callsign": "DEADEYE",
+   "score": 1129.5
+  },
+  "58": {
+   "tier": "Rare",
+   "callsign": "NEWSIE",
+   "score": 1217.4
+  },
+  "61": {
+   "tier": "Rare",
+   "callsign": "SLATS",
+   "score": 1372.8
+  },
+  "62": {
+   "tier": "Rare",
+   "callsign": "BRONCO",
+   "score": 1196.1
+  },
+  "70": {
+   "tier": "Rare",
+   "callsign": "ANTE",
+   "score": 1218.0
+  },
+  "72": {
+   "tier": "Rare",
+   "callsign": "GREYBEARD",
+   "score": 1286.5
+  },
+  "73": {
+   "tier": "Rare",
+   "callsign": "SCORCH",
+   "score": 1172.5
+  },
+  "74": {
+   "tier": "Rare",
+   "callsign": "MAINSPRING",
+   "score": 1459.1
+  },
+  "75": {
+   "tier": "Rare",
+   "callsign": "BLINK",
+   "score": 1341.5
+  },
+  "76": {
+   "tier": "Rare",
+   "callsign": "FOCUS",
+   "score": 1530.2
+  },
+  "77": {
+   "tier": "Rare",
+   "callsign": "LONG PULL",
+   "score": 1082.0
+  },
+  "78": {
+   "tier": "Rare",
+   "callsign": "MIDNIGHT",
+   "score": 1578.5
+  },
+  "79": {
+   "tier": "Rare",
+   "callsign": "REED",
+   "score": 1585.9
+  },
+  "84": {
+   "tier": "Rare",
+   "callsign": "AVALANCHE",
+   "score": 1588.8
+  },
+  "86": {
+   "tier": "Rare",
+   "callsign": "CROSSROADS",
+   "score": 1577.8
+  },
+  "88": {
+   "tier": "Rare",
+   "callsign": "WARDEN",
+   "score": 1165.4
+  },
+  "90": {
+   "tier": "Rare",
+   "callsign": "B-SIDE",
+   "score": 1455.3
+  },
+  "91": {
+   "tier": "Rare",
+   "callsign": "TEN COUNT",
+   "score": 1573.2
+  },
+  "92": {
+   "tier": "Rare",
+   "callsign": "THE HOUSE",
+   "score": 1232.7
+  },
+  "93": {
+   "tier": "Rare",
+   "callsign": "ROAD MAP",
+   "score": 1514.4
+  },
+  "94": {
+   "tier": "Rare",
+   "callsign": "GRANDFATHER",
+   "score": 1504.9
+  },
+  "97": {
+   "tier": "Rare",
+   "callsign": "GINGER SNAP",
+   "score": 1181.1
+  },
+  "98": {
+   "tier": "Rare",
+   "callsign": "HONEYSUCKLE",
+   "score": 1445.6
+  },
+  "100": {
+   "tier": "Rare",
+   "callsign": "CENTURY",
+   "score": 1473.9
+  },
+  "102": {
+   "tier": "Rare",
+   "callsign": "LEFT BANK",
+   "score": 1575.2
+  },
+  "103": {
+   "tier": "Rare",
+   "callsign": "BACKWOODS",
+   "score": 1253.2
+  },
+  "104": {
+   "tier": "Rare",
+   "callsign": "TWO TONE",
+   "score": 1535.0
+  },
+  "106": {
+   "tier": "Rare",
+   "callsign": "FIRST PRESSING",
+   "score": 1158.9
+  },
+  "107": {
+   "tier": "Rare",
+   "callsign": "CATNAP",
+   "score": 1314.2
+  },
+  "109": {
+   "tier": "Rare",
+   "callsign": "RATTLE",
+   "score": 1587.0
+  },
+  "110": {
+   "tier": "Rare",
+   "callsign": "SUNDOWN",
+   "score": 1578.8
+  },
+  "112": {
+   "tier": "Rare",
+   "callsign": "LEMON DROP",
+   "score": 1286.9
+  },
+  "113": {
+   "tier": "Rare",
+   "callsign": "NIGHT CLERK",
+   "score": 1510.3
+  },
+  "114": {
+   "tier": "Rare",
+   "callsign": "BAD PENNY",
+   "score": 1258.6
+  },
+  "115": {
+   "tier": "Rare",
+   "callsign": "CAYENNE",
+   "score": 1489.9
+  },
+  "117": {
+   "tier": "Rare",
+   "callsign": "TRAVELER",
+   "score": 1577.6
+  },
+  "118": {
+   "tier": "Rare",
+   "callsign": "FOXFIRE",
+   "score": 1397.2
+  },
+  "120": {
+   "tier": "Rare",
+   "callsign": "BOXCARS",
+   "score": 1411.7
+  },
+  "123": {
+   "tier": "Rare",
+   "callsign": "OPEN RANGE",
+   "score": 1585.2
+  },
+  "124": {
+   "tier": "Rare",
+   "callsign": "GROOVE",
+   "score": 1507.8
+  },
+  "128": {
+   "tier": "Rare",
+   "callsign": "VIOLET HOUR",
+   "score": 1409.8
+  },
+  "129": {
+   "tier": "Rare",
+   "callsign": "NIGHT PRESSING",
+   "score": 1530.9
+  },
+  "132": {
+   "tier": "Rare",
+   "callsign": "HARD EIGHT",
+   "score": 1141.4
+  },
+  "136": {
+   "tier": "Rare",
+   "callsign": "UNDERSTORY",
+   "score": 1134.2
+  },
+  "137": {
+   "tier": "Rare",
+   "callsign": "PAPER ROUTE",
+   "score": 1170.9
+  },
+  "142": {
+   "tier": "Rare",
+   "callsign": "KNUCKLEBONE",
+   "score": 1512.2
+  },
+  "144": {
+   "tier": "Rare",
+   "callsign": "APERTURE",
+   "score": 1505.1
+  },
+  "152": {
+   "tier": "Rare",
+   "callsign": "STOWAWAY",
+   "score": 1488.7
+  },
+  "155": {
+   "tier": "Rare",
+   "callsign": "VELVET ROLL",
+   "score": 1505.8
+  },
+  "167": {
+   "tier": "Rare",
+   "callsign": "NATURAL",
+   "score": 1153.5
+  },
+  "176": {
+   "tier": "Rare",
+   "callsign": "AFTERMATH",
+   "score": 1192.9
+  },
+  "285": {
+   "tier": "Rare",
+   "callsign": "ABYSS",
+   "score": 1134.1
+  },
+  "341": {
+   "tier": "Rare",
+   "callsign": "SIENNA",
+   "score": 1153.0
+  },
+  "434": {
+   "tier": "Rare",
+   "callsign": "DAHLIA",
+   "score": 1420.5
+  },
+  "435": {
+   "tier": "Rare",
+   "callsign": "SHADOW",
+   "score": 1094.9
+  },
+  "20": {
+   "tier": "Uncommon",
+   "callsign": "BLACKJACK",
+   "score": 775.5
+  },
+  "25": {
+   "tier": "Uncommon",
+   "callsign": "COPPERHEAD",
+   "score": 754.6
+  },
+  "28": {
+   "tier": "Uncommon",
+   "callsign": "BOOTLEGGER",
+   "score": 1078.2
+  },
+  "52": {
+   "tier": "Uncommon",
+   "callsign": "THROTTLE",
+   "score": 990.9
+  },
+  "59": {
+   "tier": "Uncommon",
+   "callsign": "SOOT",
+   "score": 1047.0
+  },
+  "64": {
+   "tier": "Uncommon",
+   "callsign": "EMBER",
+   "score": 823.7
+  },
+  "65": {
+   "tier": "Uncommon",
+   "callsign": "HIGH ROLLER",
+   "score": 900.2
+  },
+  "68": {
+   "tier": "Uncommon",
+   "callsign": "CINDER",
+   "score": 809.3
+  },
+  "80": {
+   "tier": "Uncommon",
+   "callsign": "LONG PLAY",
+   "score": 1032.4
+  },
+  "83": {
+   "tier": "Uncommon",
+   "callsign": "LACQUER",
+   "score": 1069.5
+  },
+  "95": {
+   "tier": "Uncommon",
+   "callsign": "WILD CARD",
+   "score": 1040.3
+  },
+  "99": {
+   "tier": "Uncommon",
+   "callsign": "PROOF",
+   "score": 1074.0
+  },
+  "101": {
+   "tier": "Uncommon",
+   "callsign": "TURNKEY",
+   "score": 598.2
+  },
+  "105": {
+   "tier": "Uncommon",
+   "callsign": "HIGH CARD",
+   "score": 1027.0
+  },
+  "111": {
+   "tier": "Uncommon",
+   "callsign": "BELLOWS",
+   "score": 977.8
+  },
+  "116": {
+   "tier": "Uncommon",
+   "callsign": "REDWOOD",
+   "score": 996.8
+  },
+  "121": {
+   "tier": "Uncommon",
+   "callsign": "CANTEEN",
+   "score": 988.7
+  },
+  "127": {
+   "tier": "Uncommon",
+   "callsign": "CROSSHARP",
+   "score": 1075.0
+  },
+  "131": {
+   "tier": "Uncommon",
+   "callsign": "WINDUP",
+   "score": 868.6
+  },
+  "134": {
+   "tier": "Uncommon",
+   "callsign": "NIGHTCAP",
+   "score": 1081.2
+  },
+  "135": {
+   "tier": "Uncommon",
+   "callsign": "FIRST STRIKE",
+   "score": 971.4
+  },
+  "140": {
+   "tier": "Uncommon",
+   "callsign": "BLUE NOTE",
+   "score": 817.5
+  },
+  "141": {
+   "tier": "Uncommon",
+   "callsign": "LITTLE FUSE",
+   "score": 824.0
+  },
+  "143": {
+   "tier": "Uncommon",
+   "callsign": "DEADBOLT",
+   "score": 1077.4
+  },
+  "145": {
+   "tier": "Uncommon",
+   "callsign": "HIP POCKET",
+   "score": 1026.1
+  },
+  "151": {
+   "tier": "Uncommon",
+   "callsign": "RED DIRT",
+   "score": 430.2
+  },
+  "153": {
+   "tier": "Uncommon",
+   "callsign": "REGULATOR",
+   "score": 1048.8
+  },
+  "156": {
+   "tier": "Uncommon",
+   "callsign": "KILN",
+   "score": 1012.3
+  },
+  "157": {
+   "tier": "Uncommon",
+   "callsign": "COLD ASH",
+   "score": 557.0
+  },
+  "159": {
+   "tier": "Uncommon",
+   "callsign": "KEYSTONE",
+   "score": 975.1
+  },
+  "161": {
+   "tier": "Uncommon",
+   "callsign": "TICK",
+   "score": 644.9
+  },
+  "162": {
+   "tier": "Uncommon",
+   "callsign": "VERDIGRIS",
+   "score": 533.9
+  },
+  "163": {
+   "tier": "Uncommon",
+   "callsign": "GATEFOLD",
+   "score": 384.7
+  },
+  "164": {
+   "tier": "Uncommon",
+   "callsign": "BULLION",
+   "score": 387.6
+  },
+  "165": {
+   "tier": "Uncommon",
+   "callsign": "TIN SANDWICH",
+   "score": 816.5
+  },
+  "166": {
+   "tier": "Uncommon",
+   "callsign": "NOIR",
+   "score": 728.4
+  },
+  "172": {
+   "tier": "Uncommon",
+   "callsign": "WISP",
+   "score": 409.9
+  },
+  "173": {
+   "tier": "Uncommon",
+   "callsign": "MATRIARCH",
+   "score": 685.1
+  },
+  "174": {
+   "tier": "Uncommon",
+   "callsign": "SWIG",
+   "score": 486.4
+  },
+  "177": {
+   "tier": "Uncommon",
+   "callsign": "BRIM",
+   "score": 385.0
+  },
+  "179": {
+   "tier": "Uncommon",
+   "callsign": "HEFT",
+   "score": 583.4
+  },
+  "180": {
+   "tier": "Uncommon",
+   "callsign": "STUB",
+   "score": 414.9
+  },
+  "182": {
+   "tier": "Uncommon",
+   "callsign": "DOUBLOON",
+   "score": 750.8
+  },
+  "184": {
+   "tier": "Uncommon",
+   "callsign": "SAGE",
+   "score": 408.4
+  },
+  "186": {
+   "tier": "Uncommon",
+   "callsign": "OBSIDIAN",
+   "score": 402.3
+  },
+  "187": {
+   "tier": "Uncommon",
+   "callsign": "SQUALL",
+   "score": 588.0
+  },
+  "188": {
+   "tier": "Uncommon",
+   "callsign": "BRINE",
+   "score": 357.5
+  },
+  "189": {
+   "tier": "Uncommon",
+   "callsign": "STITCH",
+   "score": 424.4
+  },
+  "191": {
+   "tier": "Uncommon",
+   "callsign": "FLINT",
+   "score": 577.7
+  },
+  "193": {
+   "tier": "Uncommon",
+   "callsign": "BULKHEAD",
+   "score": 592.0
+  },
+  "194": {
+   "tier": "Uncommon",
+   "callsign": "BOTTOM DEAL",
+   "score": 775.4
+  },
+  "195": {
+   "tier": "Uncommon",
+   "callsign": "VINYL",
+   "score": 762.7
+  },
+  "198": {
+   "tier": "Uncommon",
+   "callsign": "STREAK",
+   "score": 666.8
+  },
+  "200": {
+   "tier": "Uncommon",
+   "callsign": "WAGER",
+   "score": 750.9
+  },
+  "201": {
+   "tier": "Uncommon",
+   "callsign": "PALM",
+   "score": 445.1
+  },
+  "202": {
+   "tier": "Uncommon",
+   "callsign": "CHARM",
+   "score": 767.8
+  },
+  "204": {
+   "tier": "Uncommon",
+   "callsign": "MUSTARD",
+   "score": 786.5
+  },
+  "207": {
+   "tier": "Uncommon",
+   "callsign": "WORMWOOD",
+   "score": 622.6
+  },
+  "208": {
+   "tier": "Uncommon",
+   "callsign": "RELAY",
+   "score": 446.6
+  },
+  "210": {
+   "tier": "Uncommon",
+   "callsign": "PARLAY",
+   "score": 749.6
+  },
+  "211": {
+   "tier": "Uncommon",
+   "callsign": "HENNA",
+   "score": 375.5
+  },
+  "212": {
+   "tier": "Uncommon",
+   "callsign": "UMBRA",
+   "score": 959.9
+  },
+  "213": {
+   "tier": "Uncommon",
+   "callsign": "FELT",
+   "score": 601.1
+  },
+  "214": {
+   "tier": "Uncommon",
+   "callsign": "POPPY",
+   "score": 1034.8
+  },
+  "215": {
+   "tier": "Uncommon",
+   "callsign": "HERALD",
+   "score": 741.6
+  },
+  "216": {
+   "tier": "Uncommon",
+   "callsign": "HARVEST",
+   "score": 457.2
+  },
+  "218": {
+   "tier": "Uncommon",
+   "callsign": "BRAID",
+   "score": 580.5
+  },
+  "219": {
+   "tier": "Uncommon",
+   "callsign": "INDIGO",
+   "score": 375.8
+  },
+  "223": {
+   "tier": "Uncommon",
+   "callsign": "BUTTER",
+   "score": 692.4
+  },
+  "224": {
+   "tier": "Uncommon",
+   "callsign": "JET",
+   "score": 581.9
+  },
+  "230": {
+   "tier": "Uncommon",
+   "callsign": "ANVIL",
+   "score": 352.4
+  },
+  "233": {
+   "tier": "Uncommon",
+   "callsign": "CLARET",
+   "score": 808.5
+  },
+  "236": {
+   "tier": "Uncommon",
+   "callsign": "SEPIA",
+   "score": 383.7
+  },
+  "240": {
+   "tier": "Uncommon",
+   "callsign": "SHARD",
+   "score": 366.3
+  },
+  "245": {
+   "tier": "Uncommon",
+   "callsign": "RAVEN",
+   "score": 771.1
+  },
+  "247": {
+   "tier": "Uncommon",
+   "callsign": "LOAM",
+   "score": 647.2
+  },
+  "253": {
+   "tier": "Uncommon",
+   "callsign": "MALACHITE",
+   "score": 738.6
+  },
+  "256": {
+   "tier": "Uncommon",
+   "callsign": "BISON",
+   "score": 709.3
+  },
+  "262": {
+   "tier": "Uncommon",
+   "callsign": "MONOLITH",
+   "score": 524.9
+  },
+  "268": {
+   "tier": "Uncommon",
+   "callsign": "MULBERRY",
+   "score": 411.9
+  },
+  "274": {
+   "tier": "Uncommon",
+   "callsign": "MAGPIE",
+   "score": 535.5
+  },
+  "278": {
+   "tier": "Uncommon",
+   "callsign": "SABLE",
+   "score": 620.7
+  },
+  "295": {
+   "tier": "Uncommon",
+   "callsign": "HOMBURG",
+   "score": 349.0
+  },
+  "296": {
+   "tier": "Uncommon",
+   "callsign": "GRIT",
+   "score": 479.6
+  },
+  "298": {
+   "tier": "Uncommon",
+   "callsign": "DENIM",
+   "score": 674.0
+  },
+  "302": {
+   "tier": "Uncommon",
+   "callsign": "APRICOT",
+   "score": 655.7
+  },
+  "304": {
+   "tier": "Uncommon",
+   "callsign": "SHOAL",
+   "score": 397.4
+  },
+  "305": {
+   "tier": "Uncommon",
+   "callsign": "TAMARIND",
+   "score": 723.1
+  },
+  "315": {
+   "tier": "Uncommon",
+   "callsign": "EBONY",
+   "score": 787.5
+  },
+  "321": {
+   "tier": "Uncommon",
+   "callsign": "OLIVE",
+   "score": 628.5
+  },
+  "324": {
+   "tier": "Uncommon",
+   "callsign": "HAZEL",
+   "score": 353.2
+  },
+  "331": {
+   "tier": "Uncommon",
+   "callsign": "IRIS",
+   "score": 348.1
+  },
+  "333": {
+   "tier": "Uncommon",
+   "callsign": "ALDERMAN",
+   "score": 639.8
+  },
+  "334": {
+   "tier": "Uncommon",
+   "callsign": "PEPPER",
+   "score": 879.1
+  },
+  "335": {
+   "tier": "Uncommon",
+   "callsign": "CARETAKER",
+   "score": 796.8
+  },
+  "336": {
+   "tier": "Uncommon",
+   "callsign": "PANAMA",
+   "score": 639.2
+  },
+  "337": {
+   "tier": "Uncommon",
+   "callsign": "CHARTREUSE",
+   "score": 706.6
+  },
+  "338": {
+   "tier": "Uncommon",
+   "callsign": "SAVANNA",
+   "score": 699.0
+  },
+  "339": {
+   "tier": "Uncommon",
+   "callsign": "STOUT",
+   "score": 373.2
+  },
+  "343": {
+   "tier": "Uncommon",
+   "callsign": "ECLIPSE",
+   "score": 631.1
+  },
+  "344": {
+   "tier": "Uncommon",
+   "callsign": "REFRAIN",
+   "score": 445.3
+  },
+  "351": {
+   "tier": "Uncommon",
+   "callsign": "CALICO",
+   "score": 412.9
+  },
+  "353": {
+   "tier": "Uncommon",
+   "callsign": "LILAC",
+   "score": 559.3
+  },
+  "354": {
+   "tier": "Uncommon",
+   "callsign": "CELADON",
+   "score": 637.4
+  },
+  "358": {
+   "tier": "Uncommon",
+   "callsign": "MEMPHIS",
+   "score": 647.5
+  },
+  "360": {
+   "tier": "Uncommon",
+   "callsign": "MARBLE",
+   "score": 368.8
+  },
+  "363": {
+   "tier": "Uncommon",
+   "callsign": "GAZETTE",
+   "score": 629.0
+  },
+  "365": {
+   "tier": "Uncommon",
+   "callsign": "MAGMA",
+   "score": 441.0
+  },
+  "370": {
+   "tier": "Uncommon",
+   "callsign": "GLACIER",
+   "score": 594.7
+  },
+  "374": {
+   "tier": "Uncommon",
+   "callsign": "GRAPHITE",
+   "score": 409.1
+  },
+  "377": {
+   "tier": "Uncommon",
+   "callsign": "BANDIT",
+   "score": 548.4
+  },
+  "384": {
+   "tier": "Uncommon",
+   "callsign": "MINT",
+   "score": 696.8
+  },
+  "389": {
+   "tier": "Uncommon",
+   "callsign": "PORTER",
+   "score": 357.7
+  },
+  "390": {
+   "tier": "Uncommon",
+   "callsign": "LAVENDER",
+   "score": 471.5
+  },
+  "394": {
+   "tier": "Uncommon",
+   "callsign": "COMET",
+   "score": 690.3
+  },
+  "396": {
+   "tier": "Uncommon",
+   "callsign": "HAGGARD",
+   "score": 353.1
+  },
+  "401": {
+   "tier": "Uncommon",
+   "callsign": "SLICK",
+   "score": 557.7
+  },
+  "403": {
+   "tier": "Uncommon",
+   "callsign": "ECRU",
+   "score": 366.4
+  },
+  "404": {
+   "tier": "Uncommon",
+   "callsign": "ORCHID",
+   "score": 387.1
+  },
+  "408": {
+   "tier": "Uncommon",
+   "callsign": "PUMA",
+   "score": 564.8
+  },
+  "413": {
+   "tier": "Uncommon",
+   "callsign": "CHARCOAL",
+   "score": 551.1
+  },
+  "414": {
+   "tier": "Uncommon",
+   "callsign": "MERCURY",
+   "score": 655.7
+  },
+  "420": {
+   "tier": "Uncommon",
+   "callsign": "BRINDLE",
+   "score": 607.1
+  },
+  "421": {
+   "tier": "Uncommon",
+   "callsign": "BUSKER",
+   "score": 544.3
+  },
+  "422": {
+   "tier": "Uncommon",
+   "callsign": "CHAMPAGNE",
+   "score": 761.9
+  },
+  "424": {
+   "tier": "Uncommon",
+   "callsign": "CORNSILK",
+   "score": 995.1
+  },
+  "427": {
+   "tier": "Uncommon",
+   "callsign": "CHEROOT",
+   "score": 531.5
+  },
+  "429": {
+   "tier": "Uncommon",
+   "callsign": "COLOSSUS",
+   "score": 652.2
+  },
+  "430": {
+   "tier": "Uncommon",
+   "callsign": "PAPRIKA",
+   "score": 645.1
+  },
+  "431": {
+   "tier": "Uncommon",
+   "callsign": "WEASEL",
+   "score": 784.0
+  },
+  "432": {
+   "tier": "Uncommon",
+   "callsign": "HOLLY",
+   "score": 766.7
+  },
+  "433": {
+   "tier": "Uncommon",
+   "callsign": "SMOKE",
+   "score": 572.3
+  },
+  "444": {
+   "tier": "Uncommon",
+   "callsign": "SEAGLASS",
+   "score": 627.1
+  },
+  "154": {
+   "tier": "Common",
+   "callsign": "OXIDE",
+   "score": 278.3
+  },
+  "158": {
+   "tier": "Common",
+   "callsign": "DRIFTLINE",
+   "score": 204.9
+  },
+  "160": {
+   "tier": "Common",
+   "callsign": "HOLE CARD",
+   "score": 217.1
+  },
+  "168": {
+   "tier": "Common",
+   "callsign": "PASSKEY",
+   "score": 226.6
+  },
+  "169": {
+   "tier": "Common",
+   "callsign": "MOSS",
+   "score": 339.3
+  },
+  "170": {
+   "tier": "Common",
+   "callsign": "MERIDIAN",
+   "score": 173.2
+  },
+  "171": {
+   "tier": "Common",
+   "callsign": "SPARE ACE",
+   "score": 305.4
+  },
+  "175": {
+   "tier": "Common",
+   "callsign": "PLATTER",
+   "score": 282.9
+  },
+  "178": {
+   "tier": "Common",
+   "callsign": "SHAKE",
+   "score": 318.8
+  },
+  "181": {
+   "tier": "Common",
+   "callsign": "FOB",
+   "score": 283.4
+  },
+  "183": {
+   "tier": "Common",
+   "callsign": "BEND",
+   "score": 170.9
+  },
+  "185": {
+   "tier": "Common",
+   "callsign": "SPADE",
+   "score": 174.2
+  },
+  "190": {
+   "tier": "Common",
+   "callsign": "DEUCE",
+   "score": 209.1
+  },
+  "192": {
+   "tier": "Common",
+   "callsign": "ESCAPEMENT",
+   "score": 268.2
+  },
+  "196": {
+   "tier": "Common",
+   "callsign": "FLORIN",
+   "score": 268.2
+  },
+  "197": {
+   "tier": "Common",
+   "callsign": "MALT",
+   "score": 320.5
+  },
+  "199": {
+   "tier": "Common",
+   "callsign": "GOLIATH",
+   "score": 245.7
+  },
+  "203": {
+   "tier": "Common",
+   "callsign": "FROST",
+   "score": 287.7
+  },
+  "205": {
+   "tier": "Common",
+   "callsign": "MELON",
+   "score": 346.5
+  },
+  "206": {
+   "tier": "Common",
+   "callsign": "ONYX",
+   "score": 194.3
+  },
+  "209": {
+   "tier": "Common",
+   "callsign": "DAMSON",
+   "score": 293.4
+  },
+  "217": {
+   "tier": "Common",
+   "callsign": "JUNIPER",
+   "score": 186.7
+  },
+  "220": {
+   "tier": "Common",
+   "callsign": "RUST",
+   "score": 246.2
+  },
+  "221": {
+   "tier": "Common",
+   "callsign": "TEAL",
+   "score": 268.4
+  },
+  "222": {
+   "tier": "Common",
+   "callsign": "MAHOGANY",
+   "score": 286.9
+  },
+  "225": {
+   "tier": "Common",
+   "callsign": "BEDROCK",
+   "score": 252.7
+  },
+  "226": {
+   "tier": "Common",
+   "callsign": "TERRA",
+   "score": 184.7
+  },
+  "227": {
+   "tier": "Common",
+   "callsign": "DUNE",
+   "score": 214.8
+  },
+  "228": {
+   "tier": "Common",
+   "callsign": "TARNISH",
+   "score": 344.5
+  },
+  "229": {
+   "tier": "Common",
+   "callsign": "WALNUT",
+   "score": 272.8
+  },
+  "231": {
+   "tier": "Common",
+   "callsign": "SAFFRON",
+   "score": 180.0
+  },
+  "232": {
+   "tier": "Common",
+   "callsign": "FLAX",
+   "score": 240.9
+  },
+  "234": {
+   "tier": "Common",
+   "callsign": "CINNABAR",
+   "score": 232.9
+  },
+  "235": {
+   "tier": "Common",
+   "callsign": "MORTAR",
+   "score": 259.9
+  },
+  "237": {
+   "tier": "Common",
+   "callsign": "SORREL",
+   "score": 141.7
+  },
+  "238": {
+   "tier": "Common",
+   "callsign": "LAUREL",
+   "score": 281.5
+  },
+  "239": {
+   "tier": "Common",
+   "callsign": "HULL",
+   "score": 167.4
+  },
+  "241": {
+   "tier": "Common",
+   "callsign": "GARNET",
+   "score": 286.9
+  },
+  "242": {
+   "tier": "Common",
+   "callsign": "PEWTER",
+   "score": 268.6
+  },
+  "243": {
+   "tier": "Common",
+   "callsign": "BRASS",
+   "score": 216.2
+  },
+  "244": {
+   "tier": "Common",
+   "callsign": "OSPREY",
+   "score": 178.6
+  },
+  "246": {
+   "tier": "Common",
+   "callsign": "ADOBE",
+   "score": 242.6
+  },
+  "248": {
+   "tier": "Common",
+   "callsign": "TOPAZ",
+   "score": 227.8
+  },
+  "249": {
+   "tier": "Common",
+   "callsign": "TUNDRA",
+   "score": 228.5
+  },
+  "250": {
+   "tier": "Common",
+   "callsign": "SUMAC",
+   "score": 345.8
+  },
+  "251": {
+   "tier": "Common",
+   "callsign": "CARMINE",
+   "score": 267.4
+  },
+  "252": {
+   "tier": "Common",
+   "callsign": "ALABASTER",
+   "score": 178.4
+  },
+  "254": {
+   "tier": "Common",
+   "callsign": "HEATHER",
+   "score": 261.0
+  },
+  "255": {
+   "tier": "Common",
+   "callsign": "FAWN",
+   "score": 268.0
+  },
+  "257": {
+   "tier": "Common",
+   "callsign": "VELLUM",
+   "score": 167.9
+  },
+  "258": {
+   "tier": "Common",
+   "callsign": "TOFFEE",
+   "score": 302.2
+  },
+  "259": {
+   "tier": "Common",
+   "callsign": "CIRRUS",
+   "score": 248.8
+  },
+  "260": {
+   "tier": "Common",
+   "callsign": "CORDOVAN",
+   "score": 315.8
+  },
+  "261": {
+   "tier": "Common",
+   "callsign": "MADDER",
+   "score": 214.6
+  },
+  "263": {
+   "tier": "Common",
+   "callsign": "TUMBLEWEED",
+   "score": 205.8
+  },
+  "264": {
+   "tier": "Common",
+   "callsign": "STERLING",
+   "score": 166.8
+  },
+  "265": {
+   "tier": "Common",
+   "callsign": "TAWNY",
+   "score": 234.0
+  },
+  "266": {
+   "tier": "Common",
+   "callsign": "CRIMSON",
+   "score": 154.2
+  },
+  "267": {
+   "tier": "Common",
+   "callsign": "BURLAP",
+   "score": 293.1
+  },
+  "269": {
+   "tier": "Common",
+   "callsign": "BOULDER",
+   "score": 346.6
+  },
+  "270": {
+   "tier": "Common",
+   "callsign": "OCHRE",
+   "score": 221.8
+  },
+  "271": {
+   "tier": "Common",
+   "callsign": "PERIDOT",
+   "score": 264.7
+  },
+  "272": {
+   "tier": "Common",
+   "callsign": "PUMICE",
+   "score": 208.8
+  },
+  "273": {
+   "tier": "Common",
+   "callsign": "REGATTA",
+   "score": 269.7
+  },
+  "275": {
+   "tier": "Common",
+   "callsign": "BRIAR",
+   "score": 293.9
+  },
+  "276": {
+   "tier": "Common",
+   "callsign": "HUMUS",
+   "score": 319.6
+  },
+  "277": {
+   "tier": "Common",
+   "callsign": "KHAKI",
+   "score": 256.6
+  },
+  "279": {
+   "tier": "Common",
+   "callsign": "BORDEAUX",
+   "score": 238.0
+  },
+  "280": {
+   "tier": "Common",
+   "callsign": "BUCKEYE",
+   "score": 335.9
+  },
+  "281": {
+   "tier": "Common",
+   "callsign": "AUBURN",
+   "score": 222.2
+  },
+  "282": {
+   "tier": "Common",
+   "callsign": "TAUPE",
+   "score": 152.5
+  },
+  "283": {
+   "tier": "Common",
+   "callsign": "CARAMEL",
+   "score": 170.8
+  },
+  "284": {
+   "tier": "Common",
+   "callsign": "LUNAR",
+   "score": 200.6
+  },
+  "286": {
+   "tier": "Common",
+   "callsign": "WHEAT",
+   "score": 240.2
+  },
+  "287": {
+   "tier": "Common",
+   "callsign": "CANVAS",
+   "score": 268.3
+  },
+  "288": {
+   "tier": "Common",
+   "callsign": "DUSK",
+   "score": 141.4
+  },
+  "289": {
+   "tier": "Common",
+   "callsign": "COBALT",
+   "score": 305.1
+  },
+  "290": {
+   "tier": "Common",
+   "callsign": "THISTLE",
+   "score": 225.1
+  },
+  "291": {
+   "tier": "Common",
+   "callsign": "RUBY",
+   "score": 247.7
+  },
+  "292": {
+   "tier": "Common",
+   "callsign": "ZINC",
+   "score": 288.7
+  },
+  "293": {
+   "tier": "Common",
+   "callsign": "PLUM",
+   "score": 187.0
+  },
+  "294": {
+   "tier": "Common",
+   "callsign": "CITRINE",
+   "score": 264.2
+  },
+  "297": {
+   "tier": "Common",
+   "callsign": "MOCHA",
+   "score": 256.0
+  },
+  "299": {
+   "tier": "Common",
+   "callsign": "QUARRY",
+   "score": 187.6
+  },
+  "300": {
+   "tier": "Common",
+   "callsign": "VESPER",
+   "score": 237.2
+  },
+  "301": {
+   "tier": "Common",
+   "callsign": "QUINCE",
+   "score": 229.8
+  },
+  "303": {
+   "tier": "Common",
+   "callsign": "BISQUE",
+   "score": 202.6
+  },
+  "306": {
+   "tier": "Common",
+   "callsign": "VERMILION",
+   "score": 264.9
+  },
+  "307": {
+   "tier": "Common",
+   "callsign": "NAVY",
+   "score": 169.4
+  },
+  "308": {
+   "tier": "Common",
+   "callsign": "JADE",
+   "score": 194.9
+  },
+  "309": {
+   "tier": "Common",
+   "callsign": "MASSIF",
+   "score": 161.6
+  },
+  "310": {
+   "tier": "Common",
+   "callsign": "MAUVE",
+   "score": 268.0
+  },
+  "311": {
+   "tier": "Common",
+   "callsign": "GALENA",
+   "score": 218.5
+  },
+  "312": {
+   "tier": "Common",
+   "callsign": "TOBACCO",
+   "score": 255.3
+  },
+  "313": {
+   "tier": "Common",
+   "callsign": "TREACLE",
+   "score": 253.7
+  },
+  "314": {
+   "tier": "Common",
+   "callsign": "VIXEN",
+   "score": 168.5
+  },
+  "316": {
+   "tier": "Common",
+   "callsign": "LATERITE",
+   "score": 264.9
+  },
+  "317": {
+   "tier": "Common",
+   "callsign": "DIJON",
+   "score": 300.7
+  },
+  "318": {
+   "tier": "Common",
+   "callsign": "DELTA",
+   "score": 134.4
+  },
+  "319": {
+   "tier": "Common",
+   "callsign": "DOLMEN",
+   "score": 245.9
+  },
+  "320": {
+   "tier": "Common",
+   "callsign": "ROWAN",
+   "score": 272.5
+  },
+  "322": {
+   "tier": "Common",
+   "callsign": "SUEDE",
+   "score": 286.8
+  },
+  "323": {
+   "tier": "Common",
+   "callsign": "GUNMETAL",
+   "score": 269.2
+  },
+  "325": {
+   "tier": "Common",
+   "callsign": "HEMATITE",
+   "score": 169.2
+  },
+  "326": {
+   "tier": "Common",
+   "callsign": "STOGIE",
+   "score": 224.6
+  },
+  "327": {
+   "tier": "Common",
+   "callsign": "CONKER",
+   "score": 318.3
+  },
+  "328": {
+   "tier": "Common",
+   "callsign": "PEARL",
+   "score": 191.0
+  },
+  "329": {
+   "tier": "Common",
+   "callsign": "BREAKWATER",
+   "score": 224.4
+  },
+  "330": {
+   "tier": "Common",
+   "callsign": "CURFEW",
+   "score": 199.3
+  },
+  "332": {
+   "tier": "Common",
+   "callsign": "LOESS",
+   "score": 265.7
+  },
+  "340": {
+   "tier": "Common",
+   "callsign": "CHICORY",
+   "score": 199.0
+  },
+  "342": {
+   "tier": "Common",
+   "callsign": "ARROYO",
+   "score": 206.3
+  },
+  "345": {
+   "tier": "Common",
+   "callsign": "COMMODORE",
+   "score": 329.8
+  },
+  "346": {
+   "tier": "Common",
+   "callsign": "SIROCCO",
+   "score": 318.4
+  },
+  "347": {
+   "tier": "Common",
+   "callsign": "GAFFER",
+   "score": 171.0
+  },
+  "348": {
+   "tier": "Common",
+   "callsign": "AURELIA",
+   "score": 141.9
+  },
+  "349": {
+   "tier": "Common",
+   "callsign": "BASTION",
+   "score": 273.8
+  },
+  "350": {
+   "tier": "Common",
+   "callsign": "RIME",
+   "score": 324.8
+  },
+  "352": {
+   "tier": "Common",
+   "callsign": "TOQUE",
+   "score": 237.0
+  },
+  "355": {
+   "tier": "Common",
+   "callsign": "FORGE",
+   "score": 270.3
+  },
+  "356": {
+   "tier": "Common",
+   "callsign": "HORNET",
+   "score": 304.6
+  },
+  "357": {
+   "tier": "Common",
+   "callsign": "FENNEC",
+   "score": 263.3
+  },
+  "359": {
+   "tier": "Common",
+   "callsign": "ASPHALT",
+   "score": 315.2
+  },
+  "361": {
+   "tier": "Common",
+   "callsign": "CASSIA",
+   "score": 287.3
+  },
+  "362": {
+   "tier": "Common",
+   "callsign": "FJORD",
+   "score": 342.4
+  },
+  "364": {
+   "tier": "Common",
+   "callsign": "BRACKEN",
+   "score": 276.8
+  },
+  "366": {
+   "tier": "Common",
+   "callsign": "TURMERIC",
+   "score": 319.5
+  },
+  "367": {
+   "tier": "Common",
+   "callsign": "CEDAR",
+   "score": 116.3
+  },
+  "368": {
+   "tier": "Common",
+   "callsign": "MESQUITE",
+   "score": 241.7
+  },
+  "369": {
+   "tier": "Common",
+   "callsign": "CASK",
+   "score": 191.5
+  },
+  "371": {
+   "tier": "Common",
+   "callsign": "CLOVER",
+   "score": 235.5
+  },
+  "372": {
+   "tier": "Common",
+   "callsign": "MOLASSES",
+   "score": 238.1
+  },
+  "373": {
+   "tier": "Common",
+   "callsign": "FILBERT",
+   "score": 210.5
+  },
+  "375": {
+   "tier": "Common",
+   "callsign": "MASON",
+   "score": 278.1
+  },
+  "376": {
+   "tier": "Common",
+   "callsign": "BLAZE",
+   "score": 205.6
+  },
+  "378": {
+   "tier": "Common",
+   "callsign": "TELLER",
+   "score": 309.2
+  },
+  "379": {
+   "tier": "Common",
+   "callsign": "STEEL",
+   "score": 247.5
+  },
+  "380": {
+   "tier": "Common",
+   "callsign": "ARGENT",
+   "score": 199.2
+  },
+  "381": {
+   "tier": "Common",
+   "callsign": "BLUFF",
+   "score": 170.0
+  },
+  "382": {
+   "tier": "Common",
+   "callsign": "IVY",
+   "score": 271.0
+  },
+  "383": {
+   "tier": "Common",
+   "callsign": "STRAW",
+   "score": 248.1
+  },
+  "385": {
+   "tier": "Common",
+   "callsign": "WINTER",
+   "score": 260.3
+  },
+  "386": {
+   "tier": "Common",
+   "callsign": "LIONESS",
+   "score": 346.3
+  },
+  "387": {
+   "tier": "Common",
+   "callsign": "KESTREL",
+   "score": 228.8
+  },
+  "388": {
+   "tier": "Common",
+   "callsign": "BRONZE",
+   "score": 256.8
+  },
+  "391": {
+   "tier": "Common",
+   "callsign": "JONQUIL",
+   "score": 275.1
+  },
+  "392": {
+   "tier": "Common",
+   "callsign": "FERN",
+   "score": 324.4
+  },
+  "393": {
+   "tier": "Common",
+   "callsign": "PITCH",
+   "score": 270.7
+  },
+  "395": {
+   "tier": "Common",
+   "callsign": "BRICK",
+   "score": 240.2
+  },
+  "397": {
+   "tier": "Common",
+   "callsign": "SAPLING",
+   "score": 237.6
+  },
+  "398": {
+   "tier": "Common",
+   "callsign": "TRESS",
+   "score": 264.7
+  },
+  "399": {
+   "tier": "Common",
+   "callsign": "POLAR",
+   "score": 245.5
+  },
+  "400": {
+   "tier": "Common",
+   "callsign": "ROSE",
+   "score": 242.1
+  },
+  "402": {
+   "tier": "Common",
+   "callsign": "ROBIN",
+   "score": 264.3
+  },
+  "405": {
+   "tier": "Common",
+   "callsign": "OCTOBER",
+   "score": 272.4
+  },
+  "406": {
+   "tier": "Common",
+   "callsign": "MESA",
+   "score": 304.9
+  },
+  "407": {
+   "tier": "Common",
+   "callsign": "CAROB",
+   "score": 226.2
+  },
+  "409": {
+   "tier": "Common",
+   "callsign": "TITAN",
+   "score": 255.3
+  },
+  "410": {
+   "tier": "Common",
+   "callsign": "HICKORY",
+   "score": 262.9
+  },
+  "411": {
+   "tier": "Common",
+   "callsign": "SIREN",
+   "score": 210.3
+  },
+  "412": {
+   "tier": "Common",
+   "callsign": "BRUISER",
+   "score": 230.3
+  },
+  "415": {
+   "tier": "Common",
+   "callsign": "IMPALA",
+   "score": 221.9
+  },
+  "416": {
+   "tier": "Common",
+   "callsign": "SINEW",
+   "score": 242.4
+  },
+  "417": {
+   "tier": "Common",
+   "callsign": "URCHIN",
+   "score": 252.8
+  },
+  "418": {
+   "tier": "Common",
+   "callsign": "OTTER",
+   "score": 218.0
+  },
+  "419": {
+   "tier": "Common",
+   "callsign": "MAMMOTH",
+   "score": 184.1
+  },
+  "423": {
+   "tier": "Common",
+   "callsign": "VETERAN",
+   "score": 215.7
+  },
+  "425": {
+   "tier": "Common",
+   "callsign": "FEDORA",
+   "score": 263.0
+  },
+  "426": {
+   "tier": "Common",
+   "callsign": "HOBO",
+   "score": 213.6
+  },
+  "428": {
+   "tier": "Common",
+   "callsign": "CORAL",
+   "score": 190.4
+  },
+  "436": {
+   "tier": "Common",
+   "callsign": "HANGOVER",
+   "score": 251.4
+  },
+  "437": {
+   "tier": "Common",
+   "callsign": "STAG",
+   "score": 234.7
+  },
+  "438": {
+   "tier": "Common",
+   "callsign": "VALKYRIE",
+   "score": 309.4
+  },
+  "439": {
+   "tier": "Common",
+   "callsign": "KODIAK",
+   "score": 222.8
+  },
+  "440": {
+   "tier": "Common",
+   "callsign": "FORTUNE",
+   "score": 251.7
+  },
+  "441": {
+   "tier": "Common",
+   "callsign": "FARO",
+   "score": 181.4
+  },
+  "442": {
+   "tier": "Common",
+   "callsign": "COGNAC",
+   "score": 290.7
+  },
+  "443": {
+   "tier": "Common",
+   "callsign": "CROW",
+   "score": 258.9
+  }
+ }
+}

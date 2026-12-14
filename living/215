@@ -1,0 +1,89 @@
+{
+  "tokenId": 215,
+  "name": "HERALD",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Uncommon",
+    "score": 741.6
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "forest green"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "pale brown"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "grey wool"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "burgundy newsboy cap"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "ice blue"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "cigar"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "lean"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "none"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmUwr61eEXfPRZArKK6oExpUCeHdQhHAMuQYjrJwMcdQbK",
+  "currentLook": {
+    "image": "ipfs://QmUwr61eEXfPRZArKK6oExpUCeHdQhHAMuQYjrJwMcdQbK",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/215",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}

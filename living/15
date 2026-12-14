@@ -1,0 +1,89 @@
+{
+  "tokenId": 15,
+  "name": "PAYBACK",
+  "generation": 0,
+  "minted": false,
+  "owner": null,
+  "stage": "Adult",
+  "heldDays": null,
+  "rarity": {
+    "tier": "Mythic",
+    "score": 2676.2
+  },
+  "traits": [
+    {
+      "trait_type": "Field",
+      "value": "navy"
+    },
+    {
+      "trait_type": "Fur",
+      "value": "pale grey-tan"
+    },
+    {
+      "trait_type": "Jacket",
+      "value": "olive military"
+    },
+    {
+      "trait_type": "Headwear",
+      "value": "brown tweed flat cap"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "amber"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "none"
+    },
+    {
+      "trait_type": "Hand",
+      "value": "toothpick"
+    },
+    {
+      "trait_type": "Gesture",
+      "value": "presented"
+    },
+    {
+      "trait_type": "Build",
+      "value": "wiry"
+    },
+    {
+      "trait_type": "Marks",
+      "value": "nose ring"
+    },
+    {
+      "trait_type": "Sex",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Generation",
+      "value": "Gen 0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Mythic"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Base"
+    }
+  ],
+  "canonicalImage": "ipfs://QmcNSYZo62irp2m7u9YZrysUNAyhLsWnCE6J4QNz5TZZHx",
+  "currentLook": {
+    "image": "ipfs://QmcNSYZo62irp2m7u9YZrysUNAyhLsWnCE6J4QNz5TZZHx",
+    "background": null,
+    "equipped": []
+  },
+  "closet": {
+    "owned": [],
+    "equipped": []
+  },
+  "wallet": null,
+  "agentId": null,
+  "endpoint": null,
+  "context": "https://pixeldregsz-cmyk.github.io/aped-metadata/context/15",
+  "badges": [],
+  "events": [],
+  "snapshotAt": "2026-12-14T03:46:25.530Z",
+  "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
+}
