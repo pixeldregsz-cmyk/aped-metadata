@@ -5,7 +5,7 @@
   "minted": true,
   "owner": "0x4f9883c7331ba59a56360ffa3c332e0bc09029fc",
   "stage": "Adult",
-  "heldDays": 19,
+  "heldDays": 20,
   "rarity": {
     "tier": "Uncommon",
     "score": 824
@@ -93,13 +93,13 @@
   "events": [
     {
       "kind": "minted",
-      "detail": "Minted on Base in block 64416328 (2026-11-30T21:20:41.000Z); held 19 days at snapshot."
+      "detail": "Minted on Base in block 64416328 (2026-11-30T21:20:41.000Z); held 20 days at snapshot."
     },
     {
       "kind": "founding-agent",
       "detail": "Valid8 Founding Agent 1231989, score 85 (read 2026-12-13); badge https://quicksilveralgo.com/valid8/badges/1231989."
     }
   ],
-  "snapshotAt": "2026-12-20T10:28:14.134Z",
+  "snapshotAt": "2026-12-21T10:28:04.860Z",
   "source": "static snapshot generated from chain reads + published files; regenerate to refresh"
 }
